@@ -36,7 +36,7 @@ El nombre viene de *ankōru* (アンコール), lo que grita el público en Jap�
 
 ![Estadísticas de las partidas de ARAM: Caos](assets/estadisticas.jpg)
 
-**Haz capturas de pantalla.** `Alt + S` y eliges la zona. Puedes añadir flechas, texto o tapar algo antes de guardarla.
+**Haz capturas de pantalla.** `Alt + S` y haces clic en una ventana o arrastras una zona. Puedes añadir flechas, figuras, texto e imágenes, o tapar datos, y moverlo o cambiarlo todo antes de guardarla.
 
 **Ponlo a tu gusto.** El paisaje del fondo se puede atenuar, desenfocar o quitar desde Ajustes → Apariencia.
 
